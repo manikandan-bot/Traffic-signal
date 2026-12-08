@@ -117,17 +117,13 @@ while True:
 
 ```
 ##  Circuit Connection
-<img width="587" height="820" alt="image" src="https://github.com/user-attachments/assets/62ef05a7-6ad6-44b8-991a-7484636a5714" />
+<img width="841" height="543" alt="image" src="https://github.com/user-attachments/assets/0aa3840e-288e-47c3-91f6-6138f0879a15" />
 
 
 ## Code Execution Output
-<img width="572" height="573" alt="image" src="https://github.com/user-attachments/assets/f8821a5c-b166-4fbb-8c0b-0a1cef6706e5" />
-
-
-
-<img width="587" height="662" alt="image" src="https://github.com/user-attachments/assets/603b6313-c7b9-4e6a-8142-d8b91c245ba6" />
-
-<img width="565" height="611" alt="image" src="https://github.com/user-attachments/assets/9b23a877-b7d5-4b23-b311-247d6b238ce6" />
+<img width="832" height="476" alt="image" src="https://github.com/user-attachments/assets/a717c400-5d8f-465d-8e48-f25864ff2477" />
+<img width="848" height="483" alt="image" src="https://github.com/user-attachments/assets/9ea6bdd9-a1b1-47a7-9137-4408d46a6f76" />
+<img width="802" height="485" alt="image" src="https://github.com/user-attachments/assets/0d72fe34-828e-4aa2-8a92-17f7d581a252" />
 
 
 
